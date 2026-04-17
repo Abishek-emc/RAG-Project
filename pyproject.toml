@@ -1,0 +1,25 @@
+[project]
+name = "genai"
+version = "0.1.0"
+description = "Modular PDF RAG pipeline using LangChain and Chroma."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.8",
+    "langchain>=0.2.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.31",
+    "langchain-huggingface>=1.2.2",
+    "langchain-text-splitters>=1.1.2",
+    "langchain-groq>=1.1.2",
+    "pre-commit>=4.5.1",
+    "python-dotenv>=1.2.2",
+    "pypdf>=3.17.0",
+    "pymupdf",
+    "pymupdf4llm>=1.27.2.2",
+    "sentence-transformers>=2.3.0",
+    "transformers>=4.35.0",
+    "torch>=2.1.0",
+]
+
+
